@@ -1,3 +1,4 @@
+## Generic options
 The following options can be passed in to a chart:
 
 | Options            | Type    | Use                                                                                                     |
@@ -13,3 +14,10 @@ The following options can be passed in to a chart:
 | displayRoundedData | _boolean_ | whether to round float to int in legend                                                                 |
 | padding            | _object_  | padding around the chart                                                                                |
 | isHighContrastMode | _boolean_ | is the chart in high contrast mode? if so, use latColor for barr fill, and altLineStyle for line style  |
+
+## Stack bar options 
+You can configure the stacking behaviour in the stack bar chart by passing in: 
+stacking = 'normal' | 'percentage';
+
+if 'percentage', then the lowest y value for the chart will be 0, otherwise it will be whatever the smallest value of the entire data (include negative value). 
+
