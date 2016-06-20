@@ -2,7 +2,7 @@ The following options can be passed in to a chart:
 
 | Options            | Type    | Use                                                                                                     |
 |--------------------|---------|---------------------------------------------------------------------------------------------------------|
-| height             | _int _    | define the height of the chart                                                                          |
+| height             | _int_    | define the height of the chart                                                                          |
 | element            | _object_  | a d3 selector to append the chart to                                                                    |
 | margin             | _object_  | margins for the chart                                                                                   |
 | units              | _string_  | unit for the data in this chart                                                                         |
