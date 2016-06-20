@@ -17,7 +17,7 @@ The following options can be passed in to a chart:
 
 ## Stack bar options 
 You can configure the stacking behaviour in the stack bar chart by passing in: 
-stacking = 'normal' | 'percentage';
+`stacking = 'normal' | 'percentage'`;
 
 if 'percentage', then the lowest y value for the chart will be 0, otherwise it will be whatever the smallest value of the entire data (include negative value). 
 
