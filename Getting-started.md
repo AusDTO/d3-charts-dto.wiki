@@ -12,7 +12,7 @@ For example, you can start by adding only a chart graph, then you can add X and 
 ```
 import LineChart from 'd3-charts-dto/lib/javascripts/Charts/LineChart.js';
 
-let singleLineChart = new LineChart({
+let lineChart = new LineChart({
     height: 200,
     element: d3.select('#chart0'),
     type: 'line',
@@ -20,7 +20,7 @@ let singleLineChart = new LineChart({
            [{x: 2015-01-01, y: 20}, {x: 2015-02-01, y: 30}, {x: 2015-03-01, y: 20} ... ]]
 });
 
-singleLineChart.init();
+lineChart.init();
 ```
 
 Then you will see the chart:
@@ -39,8 +39,8 @@ Chart types available at this stage:
 import XAxis from 'd3-charts-dto/lib/javascripts/Charts/XAxis';
 import YAxis from 'd3-charts-dto/lib/javascripts/Charts/YAxis';
 
-let xAxis = new XAxis({chart: lSingle});
-let yAxis = new YAxis({chart: lSingle});
+let xAxis = new XAxis({chart: lineChart});
+let yAxis = new YAxis({chart: lineChart});
 
 ```
 
@@ -50,3 +50,28 @@ Then you will get:
 
 
 
+### Adding interactions and handle missing data
+
+```
+import Legend from './lib/javascripts/Charts/Legend.js';
+import NullDataLayer from './lib/javascripts/Charts/NullDataLayer.js';
+import OverlayLayer from './lib/javascripts/Charts/OverlayLayer.js';
+import XAxis from './lib/javascripts/Charts/XAxis';
+import YAxis from './lib/javascripts/Charts/YAxis';
+import LineChart from './lib/javascripts/Charts/LineChart.js';
+
+let lineChart = new LineChart({
+    height: 200,
+    element: d3.select('#chart0'),
+    type: 'line',
+    data: [[{x: 2015-01-01, y: 40}, {x: 2015-02-01, y: null}, {x: 2015-03-01, y: null} ... ],
+           [{x: 2015-01-01, y: 20}, {x: 2015-02-01, y: 30}, {x: 2015-03-01, y: 20} ... ]]
+});
+
+lineChart.init();
+let lineChartLegend = new Legend({chart: lineChart});
+let lineChartOverlay = new OverlayLayer({chart: lineChart, legend: lineChartLegend, above: true});
+let lineChartNullData = new NullDataLayer({chart: lineChart, legend: lineChartLegend, above: false});
+```
+Then you get:
+![chart with interaction](https://i.imgsafe.org/761e004558.png)
