@@ -53,12 +53,12 @@ Then you will get:
 ### Adding interactions and handle missing data
 
 ```
-import Legend from './lib/javascripts/Charts/Legend.js';
-import NullDataLayer from './lib/javascripts/Charts/NullDataLayer.js';
-import OverlayLayer from './lib/javascripts/Charts/OverlayLayer.js';
-import XAxis from './lib/javascripts/Charts/XAxis';
-import YAxis from './lib/javascripts/Charts/YAxis';
-import LineChart from './lib/javascripts/Charts/LineChart.js';
+import Legend from 'd3-charts-dto/lib/javascripts/Charts/Legend.js';
+import NullDataLayer from 'd3-charts-dto/lib/javascripts/Charts/NullDataLayer.js';
+import OverlayLayer from 'd3-charts-dto/lib/javascripts/Charts/OverlayLayer.js';
+import XAxis from 'd3-charts-dto/lib/javascripts/Charts/XAxis';
+import YAxis from 'd3-charts-dto/lib/javascripts/Charts/YAxis';
+import LineChart from 'd3-charts-dto/lib/javascripts/Charts/LineChart.js';
 
 let lineChart = new LineChart({
     height: 200,
