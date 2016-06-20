@@ -29,8 +29,11 @@ Then you will see the chart:
 
 Chart types available at this stage:
 * Line chart (include multiple series line chart)
+![line chart](https://i.imgsafe.org/764a7e2a24.png)
 * Bar chart (include stack bar chart)
+![bar chart](https://i.imgsafe.org/764a34fff9.png)
 * Pie Chart 
+![pie chart](https://i.imgsafe.org/764a82e056.png)
 
 
 ### Adding X and Y Axis
