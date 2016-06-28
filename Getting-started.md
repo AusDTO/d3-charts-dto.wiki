@@ -8,7 +8,7 @@ The library is deigned that all components of a chart are modular and can be plu
 
 For example, you can start by adding only a chart graph, then you can add X and Y axis to it, add legend + tooltip to it, and add interaction to it so the tooltip gets updated when you interact with the chart, and you can add regions indicating there are missing data for the chart. 
 
-### Create a new bare chart by calling 
+### Create a new chart by calling 
 ```
 import LineChart from 'd3-charts-dto/lib/javascripts/Charts/LineChart.js';
 
