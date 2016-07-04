@@ -4,9 +4,9 @@ Install from npm:
 
 ## 2. Create Charts 
 
-The library is deigned that all components of a chart are modular and can be plugged in like lego blocks. 
+The library is deigned that all components of a chart are modular and can be plugged in like lego blocks.
 
-For example, you can start by adding only a chart graph, then you can add X and Y axis to it, add legend + tooltip to it, and add interaction to it so the tooltip gets updated when you interact with the chart, and you can add regions indicating there are missing data for the chart. 
+For example, you can start by adding a chart graph, then you can add X and Y axis to it, a legend + tooltip to it, an interaction so that the tooltip gets updated when you hover over the chart, and you can also add regions indicating that their is missing data. 
 
 ### Create a new chart by calling 
 ```
